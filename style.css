@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Livvic:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      background: #014047;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: #014E56;
+      padding: 40px 0 100px 0;
+    }
+
+    .nav__bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .list {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .list__link {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+
+    .list__link.contact {
+      border: 1px solid #fff;
+    }
+
+    .post {
+      width: 100%;
+      margin: 120px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 100px;
+    }
+
+    .about__title {
+      font-size: 48px;
+      font-weight: 700;
+      flex: 1;
+    }
+
+    .pot__btn {
+      flex: 1.5;
+      font-size: 15px;
+      line-height: 1.8;
+      color: #c7dadd;
+    }
+
+    .main {
+      background: #014047;
+      padding: 100px 0;
+      width: 100%;
+    }
+
+    .main__title {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 70px;
+    }
+
+    .directors {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      width: 100%;
+    }
+
+    .CEO__info {
+      background: #012d33;
+      padding: 40px 20px;
+      border-radius: 8px;
+      text-align: center;
+      flex: 1;
+      position: relative;
+    }
+
+    .CEO__info img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .CEO__info .name {
+      margin-bottom: 6px;
+    }
+
+    .CEO__info p {
+      color: #79c8c7;
+      font-size: 14px;
+    }
+
+    .CEO__info::after {
+      content: "+";
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-60%);
+      width: 56px;
+      height: 56px;
+      background: #f94f4f;
+      color: #012F34;
+      font-size: 27px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .main_logo {
+      width: 100%;
+      background: #012F34;
+      text-align: center;
+      padding: 120px 0;
+      margin: 140px 0 0;
+    }
+
+    .main__info {
+      font-size: 28px;
+      margin-bottom: 60px;
+    }
+
+    .main__img {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .main__img img {
+      max-height: 40px;
+      width: auto;
+    }
+
+    .main__last {
+      width: 100%;
+      background: #F67E7E;
+      padding: 60px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0; 
+    }
+
+    .mainlast__flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .mainlasttitle {
+      font-size: 26px;
+      color: #012F34;
+      margin: 0; 
+    }
+
+    .cta-btn {
+      border: 2px solid #012F34;
+      padding: 10px 22px;
+      border-radius: 24px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #012F34;
+    }
+
+  
+    .footer {
+      background: #002529; 
+      padding: 20px 0;    
+      margin: 0;           
+    }
+
+    .footer__content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+      font-size: 22px;
+    }
+
+    .footer__content a {
+      color: #fff;
+      font-weight: 700;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .footer__content i {
+      margin-left: 20px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+ 
+
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
+  .about__title { font-size: 56px; }
+  .main__title { font-size: 36px; }
+  .mainlasttitle { font-size: 32px; }
+}
+
+@media (max-width: 1200px) {
+  .container { width: 95%; }
+  .about__title { font-size: 44px; }
+  .directors { gap: 30px; }
+}
+
+@media (max-width: 1024px) {
+  .post { flex-direction: column; gap: 60px; text-align: center; }
+  .about__title { font-size: 40px; }
+  .pot__btn { font-size: 15px; }
+  .directors { flex-wrap: wrap; justify-content: center; }
+  .main__img { gap: 40px; }
+}
+
+@media (max-width: 992px) {
+  .nav__bar { flex-direction: column; gap: 20px; }
+  .list { flex-wrap: wrap; justify-content: center; gap: 20px; }
+  .main_logo { padding: 100px 0; }
+  .main__info { font-size: 24px; }
+  .mainlast__flex { flex-direction: column; gap: 24px; text-align: center; }
+  .footer__content { flex-direction: column; gap: 24px; text-align: center; }
+}
+
+@media (max-width: 768px) {
+  .about__title { font-size: 32px; }
+  .pot__btn { font-size: 14px; line-height: 1.6; }
+  .main__title { font-size: 24px; margin-bottom: 40px; }
+  .main__img { gap: 30px; }
+  .main_logo { padding: 80px 0; }
+  .mainlasttitle { font-size: 22px; }
+  .cta-btn { padding: 8px 18px; font-size: 14px; }
+  .CEO__info { flex: 0 0 45%; }
+}
+
+@media (max-width: 600px) {
+  .header { padding: 20px 0 60px; }
+  .logo { font-size: 18px; }
+  .list__link { font-size: 13px; padding: 6px 12px; }
+  .CEO__info { flex: 0 0 100%; padding: 20px 10px; }
+  .CEO__info img { width: 70px; height: 70px; }
+  .main__info { font-size: 20px; }
+}
+
+@media (max-width: 480px) {
+  .about__title { font-size: 26px; }
+  .pot__btn { font-size: 13px; }
+  .main__title { font-size: 20px; }
+  .main_logo { padding: 60px 0; }
+  .main__img { gap: 20px; }
+  .main__last { padding: 30px 20px; }
+  .mainlasttitle { font-size: 18px; }
+  .cta-btn { font-size: 13px; padding: 8px 16px; }
+  .footer { padding: 16px 0; }
+  .footer__content a img { height: 20px; }
+  .socials i { font-size: 16px; }
+}
+
+@media (max-width: 375px) {
+  .about__title { font-size: 22px; }
+  .pot__btn { font-size: 12px; }
+  .list { gap: 10px; }
+  .list__link { font-size: 12px; padding: 5px 10px; }
+  .mainlasttitle { font-size: 16px; }
+  .cta-btn { font-size: 12px; padding: 6px 12px; }
+}
+
+@media (max-width: 320px) {
+  .logo { font-size: 16px; }
+  .list__link { font-size: 11px; padding: 4px 8px; }
+  .about__title { font-size: 20px; }
+  .pot__btn { font-size: 11px; line-height: 1.4; }
+  .mainlasttitle { font-size: 14px; }
+  .cta-btn { font-size: 11px; padding: 5px 10px; }
+}
